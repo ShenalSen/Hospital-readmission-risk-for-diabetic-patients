@@ -15,8 +15,8 @@ Open `Hospital-readmission-risk-for-diabetic-patients Private.ipynb` in Jupyter 
 - [ ] Part C: system diagram
 - [x] Part D: testing and evaluation
 - [x] Part E: EDI and sustainability
-- [ ] Part A: literature review
-- [ ] Part B: comparison of techniques
+- [x] Part A: literature review (draft in `Part_A.ipynb`)
+- [x] Part B: comparison of techniques (draft in `Part_B.ipynb`)
 
 ## Data
 
