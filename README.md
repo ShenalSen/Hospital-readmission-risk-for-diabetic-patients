@@ -14,7 +14,7 @@ Open `Cw1_StudentNumber_FullName.ipynb` in Jupyter and choose **Run All**. The d
 - [x] Part C: neural network
 - [ ] Part C: system diagram
 - [x] Part D: testing and evaluation
-- [ ] Part E: EDI and sustainability
+- [x] Part E: EDI and sustainability
 - [ ] Part A: literature review
 - [ ] Part B: comparison of techniques
 
