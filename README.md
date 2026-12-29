@@ -12,7 +12,7 @@ Open `Hospital-readmission-risk-for-diabetic-patients Private.ipynb` in Jupyter 
 
 - [x] Part C: data loading, cleaning and checks
 - [x] Part C: neural network
-- [ ] Part C: system diagram
+- [x] Part C: system diagram
 - [x] Part D: testing and evaluation
 - [x] Part E: EDI and sustainability
 - [x] Part A: literature review (draft in `Part_A.ipynb`)
