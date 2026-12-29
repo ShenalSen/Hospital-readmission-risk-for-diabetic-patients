@@ -6,14 +6,14 @@ The model is a neural network written from scratch in NumPy, compared with logis
 
 ## How to run
 
-Open `Cw1_StudentNumber_FullName.ipynb` in Jupyter and choose **Run All**. The dataset is stored inside the notebook. It needs NumPy, pandas and Matplotlib, and installs them if they are missing (this needs an internet connection).
+Open `Cw1_StudentNumber_FullName.ipynb` in Jupyter and choose **Run All**. The dataset is stored inside the notebook. It needs NumPy, pandas, Matplotlib and scikit-learn, and installs them if they are missing (this needs an internet connection).
 
 ## Progress
 
 - [x] Part C: data loading, cleaning and checks
 - [x] Part C: neural network
 - [ ] Part C: system diagram
-- [ ] Part D: testing and evaluation
+- [x] Part D: testing and evaluation
 - [ ] Part E: EDI and sustainability
 - [ ] Part A: literature review
 - [ ] Part B: comparison of techniques
