@@ -1,0 +1,1 @@
+I want same part C and D code with sinhala explanation, notebook for my use. Use technical words in Englsih and Explanation in sinhala. So create "SinCopy.ipynb" with those instructions. Explain well every part.
